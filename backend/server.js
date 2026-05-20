@@ -1,28 +1,34 @@
-const express = require('express');
-const WebSocket = require('ws');
-const pty = require('node-pty');
-const os = require('os');
+const express = require('express'); // conectara con el frontend
+const WebSocket = require('ws'); // permite la comunicacion con mi PC
+const pty = require('node-pty'); // abre una consola 
+const os = require('os'); // obtiene datos sobre mi SO
 
 const app = express();
-app.use(express.static('../frontend')); // Aquí vivirá nuestro HTML
+app.use(express.static('../frontend')); // cuando se invoque app, ira a esta carpeta y automaticamente lee el archivo index.html
 
-// Iniciamos el servidor en el puerto 3000
-const server = app.listen(3000, () => {
+
+const server = app.listen(3000, () => { // abre el puerto 3000 y nunca lo apagues
     console.log('🚀 KubeAmigo corriendo en http://localhost:3000');
-});
+}); // cuando alguien haga una peticion al puerto 3000 → invoca el express.static → index.html
 
-const wss = new WebSocket.Server({ server });
+const webSocket = new WebSocket.Server({ server }); // abre una conexion websocket en el puerto 3000 y se queda esperando
 
-// Detectamos si usas Windows (powershell) o Mac/Linux (bash)
-const shell = os.platform() === 'win32' ? 'powershell.exe' : 'bash';
-
-wss.on('connection', ws => {
-    // Abrimos una terminal real oculta en el servidor
-    const ptyProcess = pty.spawn(shell, [], { cols: 80, rows: 24 });
+webSocket.on('connection', ws => { //se ejecuta cuando alguien se conecta
     
-    // Lo que sale de la terminal, lo mandamos al navegador
-    ptyProcess.onData(data => ws.send(data));
+    // subproceso dentro del programa node.js
+    const ptyProcess = pty.spawn('ssh.exe', ['master@192.168.18.125'], { cols: 80, rows: 24 }); // crea un terminal y solo escucha lo que node.js le diga
     
-    // Lo que el usuario teclea en el navegador, lo metemos a la terminal
-    ws.on('message', msg => ptyProcess.write(msg.toString()));
+    // informacion que llega a traves del websocket
+    ptyProcess.onData(data => ws.send(data)); // [output] backend → frontend   
+    ws.on('message', msg => ptyProcess.write(msg.toString())); // [input] frontend → backend
+
+    ws.on('close', () => {
+        console.log('--- AmigoKloud - Close connection... ---');
+        ptyProcess.kill();
+    });
+
+    ws.on('error', (err) => {
+        console.error('Error en WebSocket:', err);
+        ptyProcess.kill();
+    });
 });

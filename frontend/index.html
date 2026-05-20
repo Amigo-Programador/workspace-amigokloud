@@ -26,10 +26,10 @@
     <script>
         // Inicializamos la pantalla del terminal
         const term = new Terminal({ theme: { background: '#000' }});
-        term.open(document.getElementById('terminal'));
+        term.open(document.getElementById('terminal')); // incrusta el terminar creado arriba y lo incrusta en el <div>="terminal"
 
-        // Nos conectamos al servidor Node.js
-        const socket = new WebSocket('ws://localhost:3000');
+        // crea una conexion websocket hacia el puerto 3000, justo donde el node.js esta esperando
+        const socket = new WebSocket('ws://localhost:3000'); // el backend escucha y envia la informacion al terminal que creo internamente
 
         // Bidireccionalidad: Dibujar en pantalla y enviar teclas
         socket.onmessage = (e) => term.write(e.data);
