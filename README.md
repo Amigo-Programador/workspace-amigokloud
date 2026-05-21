@@ -1,3 +1,3 @@
-KubeAmigo
+AmigoKloud
 
 Laborario para ejercicios de Kubernetes
