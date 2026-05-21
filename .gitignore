@@ -1,0 +1,7 @@
+# Secretos de Kubernetes
+kubeconfig
+.kube/
+
+# Dependencias de Node
+node_modules/
+npm-debug.log

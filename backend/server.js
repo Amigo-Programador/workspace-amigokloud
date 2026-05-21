@@ -14,9 +14,10 @@ const server = app.listen(3000, () => { // abre el puerto 3000 y nunca lo apague
 const webSocket = new WebSocket.Server({ server }); // abre una conexion websocket en el puerto 3000 y se queda esperando
 
 webSocket.on('connection', ws => { //se ejecuta cuando alguien se conecta
-    
+    console.log('✨ Nuevo estudiante en AmigoKloud conectado');
     // subproceso dentro del programa node.js
-    const ptyProcess = pty.spawn('ssh.exe', ['master@192.168.18.125'], { cols: 80, rows: 24 }); // crea un terminal y solo escucha lo que node.js le diga
+    const ptyProcess = pty.spawn('docker', ['run', '-it', '--rm', 'amigokloud'], // Se borra al cerrar para no dejar basura, El nombre que le pusimos en el paso 1
+        { cols: 80, rows: 24 }); // crea un terminal y solo escucha lo que node.js le diga
     
     // informacion que llega a traves del websocket
     ptyProcess.onData(data => ws.send(data)); // [output] backend → frontend   
@@ -25,6 +26,7 @@ webSocket.on('connection', ws => { //se ejecuta cuando alguien se conecta
     ws.on('close', () => {
         console.log('--- AmigoKloud - Close connection... ---');
         ptyProcess.kill();
+        console.log('🛑 Contenedor destruido');
     });
 
     ws.on('error', (err) => {
