@@ -1,0 +1,318 @@
+<mxfile host="app.diagrams.net" pages="3">
+  <diagram name="Página-1" id="nuQ6jv6Z4yh3Z-V5QScx">
+    <mxGraphModel dx="2585" dy="933" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="YD2IwjcFS-KVmnajUKXk-2" parent="1" style="swimlane;whiteSpace=wrap;html=1;" value="Backend" vertex="1">
+          <mxGeometry height="510" width="640" x="40" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="YD2IwjcFS-KVmnajUKXk-11" edge="1" parent="YD2IwjcFS-KVmnajUKXk-2" source="YD2IwjcFS-KVmnajUKXk-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;strokeColor=light-dark(#000000,#FF0000);" target="YD2IwjcFS-KVmnajUKXk-7" value=".listen()">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="YD2IwjcFS-KVmnajUKXk-3" parent="YD2IwjcFS-KVmnajUKXk-2" style="whiteSpace=wrap;html=1;" value="app&lt;div&gt;&lt;div style=&quot;color: rgb(187, 190, 191); background-color: rgb(18, 19, 20); font-family: Consolas, &amp;quot;Courier New&amp;quot;, monospace; font-size: 14px; line-height: 19px; white-space: pre;&quot;&gt;&lt;span style=&quot;color: #d2a8ff;&quot;&gt;express&lt;/span&gt;()&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="50" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="YD2IwjcFS-KVmnajUKXk-13" edge="1" parent="YD2IwjcFS-KVmnajUKXk-2" source="YD2IwjcFS-KVmnajUKXk-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=light-dark(#000000,#FF0000);" target="YD2IwjcFS-KVmnajUKXk-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="YD2IwjcFS-KVmnajUKXk-7" parent="YD2IwjcFS-KVmnajUKXk-2" style="whiteSpace=wrap;html=1;" value="server&lt;div&gt;&lt;div style=&quot;color: rgb(187, 190, 191); background-color: rgb(18, 19, 20); font-family: Consolas, &amp;quot;Courier New&amp;quot;, monospace; font-size: 14px; line-height: 19px; white-space: pre;&quot;&gt;&lt;span style=&quot;color: #79c0ff;&quot;&gt;app&lt;/span&gt;.&lt;span style=&quot;color: #d2a8ff;&quot;&gt;listen&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="130" x="45" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="YD2IwjcFS-KVmnajUKXk-12" parent="YD2IwjcFS-KVmnajUKXk-2" style="whiteSpace=wrap;html=1;" value="webSocket" vertex="1">
+          <mxGeometry height="60" width="120" x="50" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="YD2IwjcFS-KVmnajUKXk-19" parent="YD2IwjcFS-KVmnajUKXk-2" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;" value="Dockerfile" vertex="1">
+          <mxGeometry height="50" width="150" x="440" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="YD2IwjcFS-KVmnajUKXk-20" parent="YD2IwjcFS-KVmnajUKXk-2" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;" value="kubeconfig" vertex="1">
+          <mxGeometry height="50" width="150" x="240" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="YD2IwjcFS-KVmnajUKXk-26" edge="1" parent="YD2IwjcFS-KVmnajUKXk-2" source="YD2IwjcFS-KVmnajUKXk-25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontColor=light-dark(#D6B656,#FFFF00);strokeColor=light-dark(#D6B656,#FFFF00);" target="YD2IwjcFS-KVmnajUKXk-20">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="315" y="265" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YD2IwjcFS-KVmnajUKXk-25" parent="YD2IwjcFS-KVmnajUKXk-2" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=2" value="Copias manualmente el archivo kubeconfig del master node a la ruta de tu proyecto" vertex="1">
+          <mxGeometry height="30" width="180" x="240" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="YD2IwjcFS-KVmnajUKXk-45" edge="1" parent="YD2IwjcFS-KVmnajUKXk-2" source="YD2IwjcFS-KVmnajUKXk-42" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontColor=light-dark(#000000,#FFFF33);strokeColor=light-dark(#000000,#FFFF33);" target="YD2IwjcFS-KVmnajUKXk-19">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="YD2IwjcFS-KVmnajUKXk-42" parent="YD2IwjcFS-KVmnajUKXk-2" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=default;" value="&lt;span style=&quot;font-size: 11px; font-style: italic; white-space: nowrap;&quot;&gt;&lt;font style=&quot;&quot;&gt;Tu creas manualmente la imagen&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="485" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="YD2IwjcFS-KVmnajUKXk-4" parent="1" style="swimlane;whiteSpace=wrap;html=1;" value="Frondend" vertex="1">
+          <mxGeometry height="520" width="680" x="720" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="YD2IwjcFS-KVmnajUKXk-5" parent="YD2IwjcFS-KVmnajUKXk-4" style="whiteSpace=wrap;html=1;verticalAlign=top;" value="index.html" vertex="1">
+          <mxGeometry height="380" width="540" x="60" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="YD2IwjcFS-KVmnajUKXk-34" parent="YD2IwjcFS-KVmnajUKXk-4" style="swimlane;whiteSpace=wrap;html=1;" value="&lt;div style=&quot;color: #bbbebf;background-color: #121314;font-family: Consolas, &#39;Courier New&#39;, monospace;font-weight: normal;font-size: 14px;line-height: 19px;white-space: pre;&quot;&gt;&lt;span style=&quot;color: #d7ba7d;&quot;&gt;#instrucciones&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="200" width="200" x="130" y="155" as="geometry">
+            <mxRectangle height="30" width="150" x="1460" y="170" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YD2IwjcFS-KVmnajUKXk-35" parent="YD2IwjcFS-KVmnajUKXk-4" style="swimlane;whiteSpace=wrap;html=1;" value="&lt;div style=&quot;color: #bbbebf;background-color: #121314;font-family: Consolas, &#39;Courier New&#39;, monospace;font-weight: normal;font-size: 14px;line-height: 19px;white-space: pre;&quot;&gt;&lt;span style=&quot;color: #d7ba7d;&quot;&gt;#terminal&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="200" width="200" x="330" y="155" as="geometry" />
+        </mxCell>
+        <mxCell id="YD2IwjcFS-KVmnajUKXk-48" edge="1" parent="YD2IwjcFS-KVmnajUKXk-35" source="YD2IwjcFS-KVmnajUKXk-36" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=light-dark(#000000,#00FF00);endArrow=none;endFill=0;" target="YD2IwjcFS-KVmnajUKXk-37">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="YD2IwjcFS-KVmnajUKXk-36" parent="YD2IwjcFS-KVmnajUKXk-35" style="whiteSpace=wrap;html=1;" value="xterm" vertex="1">
+          <mxGeometry height="90" width="160" x="20" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="YD2IwjcFS-KVmnajUKXk-37" parent="YD2IwjcFS-KVmnajUKXk-35" style="whiteSpace=wrap;html=1;" value="WebSocket" vertex="1">
+          <mxGeometry height="40" width="120" x="40" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="YD2IwjcFS-KVmnajUKXk-6" edge="1" parent="1" source="YD2IwjcFS-KVmnajUKXk-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=light-dark(#000000,#00FF00);" target="YD2IwjcFS-KVmnajUKXk-5" value="app.use(express.static(&#39;../frontend&#39;))">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="640" y="200" />
+              <mxPoint x="640" y="200" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YD2IwjcFS-KVmnajUKXk-8" parent="1" style="swimlane;whiteSpace=wrap;html=1;" value="Docker" vertex="1">
+          <mxGeometry height="340" width="640" x="40" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="YD2IwjcFS-KVmnajUKXk-28" edge="1" parent="YD2IwjcFS-KVmnajUKXk-8" source="YD2IwjcFS-KVmnajUKXk-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=light-dark(#000000,#FF0000);" target="YD2IwjcFS-KVmnajUKXk-27">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="YD2IwjcFS-KVmnajUKXk-14" parent="YD2IwjcFS-KVmnajUKXk-8" style="whiteSpace=wrap;html=1;" value="&lt;div&gt;IMAGEN&lt;/div&gt;amigokloud" vertex="1">
+          <mxGeometry height="60" width="120" x="50" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="YD2IwjcFS-KVmnajUKXk-27" parent="YD2IwjcFS-KVmnajUKXk-8" style="whiteSpace=wrap;html=1;" value="CONTAINER&lt;div&gt;amigokloud&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="50" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="YD2IwjcFS-KVmnajUKXk-49" edge="1" parent="1" source="YD2IwjcFS-KVmnajUKXk-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=light-dark(#000000,#FF0000);startArrow=block;startFill=1;endArrow=block;endFill=1;" target="YD2IwjcFS-KVmnajUKXk-12">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-200" y="500" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YD2IwjcFS-KVmnajUKXk-9" parent="1" style="whiteSpace=wrap;html=1;" value="localhost:3000" vertex="1">
+          <mxGeometry height="60" width="120" x="-260" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="YD2IwjcFS-KVmnajUKXk-10" edge="1" parent="1" source="YD2IwjcFS-KVmnajUKXk-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;startArrow=classicThin;startFill=0;endArrow=none;endFill=0;strokeColor=light-dark(#000000,#FF0000);" target="YD2IwjcFS-KVmnajUKXk-9" value="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="YD2IwjcFS-KVmnajUKXk-15" edge="1" parent="1" source="YD2IwjcFS-KVmnajUKXk-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;strokeColor=light-dark(#000000,#FF0000);" target="YD2IwjcFS-KVmnajUKXk-14" value="&lt;div style=&quot;color: rgb(187, 190, 191); background-color: rgb(18, 19, 20); font-family: Consolas, &amp;quot;Courier New&amp;quot;, monospace; font-size: 14px; line-height: 19px; white-space: pre;&quot;&gt;&lt;span style=&quot;color: rgb(78, 201, 176);&quot;&gt;pty&lt;/span&gt;&lt;span style=&quot;color: rgb(201, 209, 217);&quot;&gt;.&lt;/span&gt;&lt;span style=&quot;color: rgb(210, 168, 255);&quot;&gt;spawn&lt;/span&gt;&lt;span style=&quot;color: rgb(201, 209, 217);&quot;&gt;(&lt;/span&gt;&lt;span style=&quot;color: rgb(165, 214, 255);&quot;&gt;&#39;docker&#39;&lt;/span&gt;&lt;span style=&quot;color: rgb(201, 209, 217);&quot;&gt;, [&lt;/span&gt;&lt;span style=&quot;color: rgb(165, 214, 255);&quot;&gt;&#39;run&#39;&lt;/span&gt;&lt;span style=&quot;color: rgb(201, 209, 217);&quot;&gt;, &lt;/span&gt;&lt;span style=&quot;color: rgb(165, 214, 255);&quot;&gt;&#39;-it&#39;&lt;/span&gt;&lt;span style=&quot;color: rgb(201, 209, 217);&quot;&gt;, &lt;/span&gt;&lt;span style=&quot;color: rgb(165, 214, 255);&quot;&gt;&#39;--rm&#39;&lt;/span&gt;&lt;span style=&quot;color: rgb(201, 209, 217);&quot;&gt;, &lt;/span&gt;&lt;span style=&quot;color: rgb(165, 214, 255);&quot;&gt;&#39;amigokloud&#39;&lt;/span&gt;&lt;span style=&quot;color: rgb(201, 209, 217);&quot;&gt;])&lt;/span&gt;&lt;/div&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YD2IwjcFS-KVmnajUKXk-21" edge="1" parent="1" source="YD2IwjcFS-KVmnajUKXk-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;endArrow=none;endFill=0;strokeColor=light-dark(#000000,#33FFFF);" target="YD2IwjcFS-KVmnajUKXk-14">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="350" y="760" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YD2IwjcFS-KVmnajUKXk-23" edge="1" parent="1" source="YD2IwjcFS-KVmnajUKXk-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;fontStyle=2;strokeColor=light-dark(#D6B656,#FFFF00);" target="YD2IwjcFS-KVmnajUKXk-14" value="docker build -t amigokloud .">
+          <mxGeometry relative="1" x="-0.0008" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="555" y="780" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YD2IwjcFS-KVmnajUKXk-29" parent="1" style="swimlane;whiteSpace=wrap;html=1;" value="KUBERNETES" vertex="1">
+          <mxGeometry height="500" width="640" x="40" y="1070" as="geometry" />
+        </mxCell>
+        <mxCell id="YD2IwjcFS-KVmnajUKXk-51" parent="YD2IwjcFS-KVmnajUKXk-29" style="swimlane;whiteSpace=wrap;html=1;" value="MASTER NODE" vertex="1">
+          <mxGeometry height="200" width="200" x="30" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="YD2IwjcFS-KVmnajUKXk-54" parent="YD2IwjcFS-KVmnajUKXk-51" style="whiteSpace=wrap;html=1;" value="kube-apiserver" vertex="1">
+          <mxGeometry height="60" width="120" x="40" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="YD2IwjcFS-KVmnajUKXk-52" parent="YD2IwjcFS-KVmnajUKXk-29" style="swimlane;whiteSpace=wrap;html=1;" value="WORKER NODE" vertex="1">
+          <mxGeometry height="200" width="200" x="360" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="YD2IwjcFS-KVmnajUKXk-31" edge="1" parent="1" source="YD2IwjcFS-KVmnajUKXk-30" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fillColor=#fff2cc;strokeColor=light-dark(#D6B656,#FFFF00);gradientColor=#ffd966;startSize=15;" target="YD2IwjcFS-KVmnajUKXk-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="YD2IwjcFS-KVmnajUKXk-30" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="Actor" vertex="1">
+          <mxGeometry height="60" width="30" x="-460" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="YD2IwjcFS-KVmnajUKXk-46" edge="1" parent="1" source="YD2IwjcFS-KVmnajUKXk-37" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=light-dark(#000000,#00FF00);startArrow=block;startFill=1;endArrow=block;endFill=1;" target="YD2IwjcFS-KVmnajUKXk-9">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1440" y="415" />
+              <mxPoint x="1440" y="40" />
+              <mxPoint x="-200" y="40" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YD2IwjcFS-KVmnajUKXk-53" edge="1" parent="1" source="YD2IwjcFS-KVmnajUKXk-27" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=light-dark(#000000,#FF0000);" target="YD2IwjcFS-KVmnajUKXk-54" value="COMANDO&lt;br&gt;+&lt;br&gt;kubeconfig">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="PtS5-v6IkC5vTVtG7BFB" name="Página-2">
+    <mxGraphModel dx="2233" dy="746" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="AYrtmmuakhs-ZCIX8E3e-1" parent="1" style="swimlane;whiteSpace=wrap;html=1;" value="Backend" vertex="1">
+          <mxGeometry height="510" width="640" x="450" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="AYrtmmuakhs-ZCIX8E3e-2" edge="1" parent="AYrtmmuakhs-ZCIX8E3e-1" source="AYrtmmuakhs-ZCIX8E3e-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;strokeColor=light-dark(#000000,#FF0000);" target="AYrtmmuakhs-ZCIX8E3e-5" value=".listen()">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AYrtmmuakhs-ZCIX8E3e-3" parent="AYrtmmuakhs-ZCIX8E3e-1" style="whiteSpace=wrap;html=1;" value="app&lt;div&gt;&lt;div style=&quot;color: rgb(187, 190, 191); background-color: rgb(18, 19, 20); font-family: Consolas, &amp;quot;Courier New&amp;quot;, monospace; font-size: 14px; line-height: 19px; white-space: pre;&quot;&gt;&lt;span style=&quot;color: #d2a8ff;&quot;&gt;express&lt;/span&gt;()&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="50" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="AYrtmmuakhs-ZCIX8E3e-4" edge="1" parent="AYrtmmuakhs-ZCIX8E3e-1" source="AYrtmmuakhs-ZCIX8E3e-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=light-dark(#000000,#FF0000);" target="AYrtmmuakhs-ZCIX8E3e-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AYrtmmuakhs-ZCIX8E3e-5" parent="AYrtmmuakhs-ZCIX8E3e-1" style="whiteSpace=wrap;html=1;" value="server&lt;div&gt;&lt;div style=&quot;color: rgb(187, 190, 191); background-color: rgb(18, 19, 20); font-family: Consolas, &amp;quot;Courier New&amp;quot;, monospace; font-size: 14px; line-height: 19px; white-space: pre;&quot;&gt;&lt;span style=&quot;color: #79c0ff;&quot;&gt;app&lt;/span&gt;.&lt;span style=&quot;color: #d2a8ff;&quot;&gt;listen&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="130" x="45" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="AYrtmmuakhs-ZCIX8E3e-6" parent="AYrtmmuakhs-ZCIX8E3e-1" style="whiteSpace=wrap;html=1;" value="webSocket" vertex="1">
+          <mxGeometry height="60" width="120" x="50" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="AYrtmmuakhs-ZCIX8E3e-7" parent="AYrtmmuakhs-ZCIX8E3e-1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;" value="Dockerfile" vertex="1">
+          <mxGeometry height="50" width="150" x="440" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="AYrtmmuakhs-ZCIX8E3e-8" parent="AYrtmmuakhs-ZCIX8E3e-1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;" value="kubeconfig" vertex="1">
+          <mxGeometry height="50" width="150" x="240" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="AYrtmmuakhs-ZCIX8E3e-9" edge="1" parent="AYrtmmuakhs-ZCIX8E3e-1" source="AYrtmmuakhs-ZCIX8E3e-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontColor=light-dark(#D6B656,#FFFF00);strokeColor=light-dark(#D6B656,#FFFF00);" target="AYrtmmuakhs-ZCIX8E3e-8">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="315" y="265" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="AYrtmmuakhs-ZCIX8E3e-10" parent="AYrtmmuakhs-ZCIX8E3e-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=2" value="Copias manualmente el archivo kubeconfig del master node a la ruta de tu proyecto" vertex="1">
+          <mxGeometry height="50" width="180" x="240" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="AYrtmmuakhs-ZCIX8E3e-11" edge="1" parent="AYrtmmuakhs-ZCIX8E3e-1" source="AYrtmmuakhs-ZCIX8E3e-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontColor=light-dark(#000000,#FFFF33);strokeColor=light-dark(#000000,#FFFF33);" target="AYrtmmuakhs-ZCIX8E3e-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AYrtmmuakhs-ZCIX8E3e-12" parent="AYrtmmuakhs-ZCIX8E3e-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=default;" value="&lt;span style=&quot;font-size: 11px; font-style: italic; white-space: nowrap;&quot;&gt;&lt;font style=&quot;&quot;&gt;Tu creas manualmente la imagen&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="485" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="AYrtmmuakhs-ZCIX8E3e-13" parent="1" style="swimlane;whiteSpace=wrap;html=1;" value="Frondend" vertex="1">
+          <mxGeometry height="520" width="680" x="1130" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="AYrtmmuakhs-ZCIX8E3e-14" parent="AYrtmmuakhs-ZCIX8E3e-13" style="whiteSpace=wrap;html=1;verticalAlign=top;" value="index.html" vertex="1">
+          <mxGeometry height="380" width="540" x="60" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="AYrtmmuakhs-ZCIX8E3e-15" parent="AYrtmmuakhs-ZCIX8E3e-13" style="swimlane;whiteSpace=wrap;html=1;" value="&lt;div style=&quot;color: #bbbebf;background-color: #121314;font-family: Consolas, &#39;Courier New&#39;, monospace;font-weight: normal;font-size: 14px;line-height: 19px;white-space: pre;&quot;&gt;&lt;span style=&quot;color: #d7ba7d;&quot;&gt;#instrucciones&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="200" width="200" x="130" y="155" as="geometry">
+            <mxRectangle height="30" width="150" x="1460" y="170" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="AYrtmmuakhs-ZCIX8E3e-16" parent="AYrtmmuakhs-ZCIX8E3e-13" style="swimlane;whiteSpace=wrap;html=1;" value="&lt;div style=&quot;color: #bbbebf;background-color: #121314;font-family: Consolas, &#39;Courier New&#39;, monospace;font-weight: normal;font-size: 14px;line-height: 19px;white-space: pre;&quot;&gt;&lt;span style=&quot;color: #d7ba7d;&quot;&gt;#terminal&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="200" width="200" x="330" y="155" as="geometry" />
+        </mxCell>
+        <mxCell id="AYrtmmuakhs-ZCIX8E3e-17" edge="1" parent="AYrtmmuakhs-ZCIX8E3e-16" source="AYrtmmuakhs-ZCIX8E3e-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=light-dark(#000000,#00FF00);endArrow=none;endFill=0;" target="AYrtmmuakhs-ZCIX8E3e-19">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AYrtmmuakhs-ZCIX8E3e-18" parent="AYrtmmuakhs-ZCIX8E3e-16" style="whiteSpace=wrap;html=1;" value="xterm" vertex="1">
+          <mxGeometry height="90" width="160" x="20" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="AYrtmmuakhs-ZCIX8E3e-19" parent="AYrtmmuakhs-ZCIX8E3e-16" style="whiteSpace=wrap;html=1;" value="WebSocket" vertex="1">
+          <mxGeometry height="40" width="120" x="40" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="AYrtmmuakhs-ZCIX8E3e-20" edge="1" parent="1" source="AYrtmmuakhs-ZCIX8E3e-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=light-dark(#000000,#00FF00);" target="AYrtmmuakhs-ZCIX8E3e-14" value="app.use(express.static(&#39;../frontend&#39;))">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1050" y="760" />
+              <mxPoint x="1050" y="760" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="AYrtmmuakhs-ZCIX8E3e-21" parent="1" style="swimlane;whiteSpace=wrap;html=1;" value="Docker" vertex="1">
+          <mxGeometry height="340" width="640" x="450" y="1210" as="geometry" />
+        </mxCell>
+        <mxCell id="AYrtmmuakhs-ZCIX8E3e-22" edge="1" parent="AYrtmmuakhs-ZCIX8E3e-21" source="AYrtmmuakhs-ZCIX8E3e-23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=light-dark(#000000,#FF0000);" target="AYrtmmuakhs-ZCIX8E3e-24">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AYrtmmuakhs-ZCIX8E3e-23" parent="AYrtmmuakhs-ZCIX8E3e-21" style="whiteSpace=wrap;html=1;" value="&lt;div&gt;IMAGEN&lt;/div&gt;amigokloud" vertex="1">
+          <mxGeometry height="60" width="120" x="50" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="AYrtmmuakhs-ZCIX8E3e-24" parent="AYrtmmuakhs-ZCIX8E3e-21" style="whiteSpace=wrap;html=1;" value="CONTAINER&lt;div&gt;amigokloud&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="50" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="AYrtmmuakhs-ZCIX8E3e-25" edge="1" parent="1" source="AYrtmmuakhs-ZCIX8E3e-26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=light-dark(#000000,#FF0000);startArrow=block;startFill=1;endArrow=block;endFill=1;" target="AYrtmmuakhs-ZCIX8E3e-6">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="210" y="1060" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="AYrtmmuakhs-ZCIX8E3e-26" parent="1" style="whiteSpace=wrap;html=1;" value="localhost:3000" vertex="1">
+          <mxGeometry height="60" width="120" x="150" y="890" as="geometry" />
+        </mxCell>
+        <mxCell id="AYrtmmuakhs-ZCIX8E3e-27" edge="1" parent="1" source="AYrtmmuakhs-ZCIX8E3e-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;startArrow=classicThin;startFill=0;endArrow=none;endFill=0;strokeColor=light-dark(#000000,#FF0000);" target="AYrtmmuakhs-ZCIX8E3e-26" value="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AYrtmmuakhs-ZCIX8E3e-28" edge="1" parent="1" source="AYrtmmuakhs-ZCIX8E3e-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=none;endFill=0;strokeColor=light-dark(#000000,#FF0000);" target="AYrtmmuakhs-ZCIX8E3e-23" value="&lt;div style=&quot;color: rgb(187, 190, 191); background-color: rgb(18, 19, 20); font-family: Consolas, &amp;quot;Courier New&amp;quot;, monospace; font-size: 14px; line-height: 19px; white-space: pre;&quot;&gt;&lt;span style=&quot;color: rgb(78, 201, 176);&quot;&gt;pty&lt;/span&gt;&lt;span style=&quot;color: rgb(201, 209, 217);&quot;&gt;.&lt;/span&gt;&lt;span style=&quot;color: rgb(210, 168, 255);&quot;&gt;spawn&lt;/span&gt;&lt;span style=&quot;color: rgb(201, 209, 217);&quot;&gt;(&lt;/span&gt;&lt;span style=&quot;color: rgb(165, 214, 255);&quot;&gt;&#39;docker&#39;&lt;/span&gt;&lt;span style=&quot;color: rgb(201, 209, 217);&quot;&gt;, [&lt;/span&gt;&lt;span style=&quot;color: rgb(165, 214, 255);&quot;&gt;&#39;run&#39;&lt;/span&gt;&lt;span style=&quot;color: rgb(201, 209, 217);&quot;&gt;, &lt;/span&gt;&lt;span style=&quot;color: rgb(165, 214, 255);&quot;&gt;&#39;-it&#39;&lt;/span&gt;&lt;span style=&quot;color: rgb(201, 209, 217);&quot;&gt;, &lt;/span&gt;&lt;span style=&quot;color: rgb(165, 214, 255);&quot;&gt;&#39;--rm&#39;&lt;/span&gt;&lt;span style=&quot;color: rgb(201, 209, 217);&quot;&gt;, &lt;/span&gt;&lt;span style=&quot;color: rgb(165, 214, 255);&quot;&gt;&#39;amigokloud&#39;&lt;/span&gt;&lt;span style=&quot;color: rgb(201, 209, 217);&quot;&gt;])&lt;/span&gt;&lt;/div&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="AYrtmmuakhs-ZCIX8E3e-29" edge="1" parent="1" source="AYrtmmuakhs-ZCIX8E3e-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;endArrow=none;endFill=0;strokeColor=light-dark(#000000,#33FFFF);" target="AYrtmmuakhs-ZCIX8E3e-23">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="760" y="1320" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="AYrtmmuakhs-ZCIX8E3e-30" edge="1" parent="1" source="AYrtmmuakhs-ZCIX8E3e-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;fontStyle=2;strokeColor=light-dark(#D6B656,#FFFF00);" target="AYrtmmuakhs-ZCIX8E3e-23" value="docker build -t amigokloud .">
+          <mxGeometry relative="1" x="-0.0008" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="965" y="1340" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="AYrtmmuakhs-ZCIX8E3e-31" parent="1" style="swimlane;whiteSpace=wrap;html=1;" value="KUBERNETES" vertex="1">
+          <mxGeometry height="500" width="640" x="450" y="1630" as="geometry" />
+        </mxCell>
+        <mxCell id="AYrtmmuakhs-ZCIX8E3e-32" parent="AYrtmmuakhs-ZCIX8E3e-31" style="swimlane;whiteSpace=wrap;html=1;" value="MASTER NODE" vertex="1">
+          <mxGeometry height="200" width="200" x="30" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="AYrtmmuakhs-ZCIX8E3e-33" parent="AYrtmmuakhs-ZCIX8E3e-32" style="whiteSpace=wrap;html=1;" value="kube-apiserver" vertex="1">
+          <mxGeometry height="60" width="120" x="40" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="AYrtmmuakhs-ZCIX8E3e-34" parent="AYrtmmuakhs-ZCIX8E3e-31" style="swimlane;whiteSpace=wrap;html=1;" value="WORKER NODE" vertex="1">
+          <mxGeometry height="200" width="200" x="360" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="AYrtmmuakhs-ZCIX8E3e-35" edge="1" parent="1" source="AYrtmmuakhs-ZCIX8E3e-36" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fillColor=#fff2cc;strokeColor=light-dark(#D6B656,#FFFF00);gradientColor=#ffd966;startSize=15;" target="AYrtmmuakhs-ZCIX8E3e-26">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AYrtmmuakhs-ZCIX8E3e-36" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="Actor" vertex="1">
+          <mxGeometry height="60" width="30" x="-50" y="890" as="geometry" />
+        </mxCell>
+        <mxCell id="AYrtmmuakhs-ZCIX8E3e-37" edge="1" parent="1" source="AYrtmmuakhs-ZCIX8E3e-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=light-dark(#000000,#00FF00);startArrow=block;startFill=1;endArrow=block;endFill=1;" target="AYrtmmuakhs-ZCIX8E3e-26">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1850" y="975" />
+              <mxPoint x="1850" y="600" />
+              <mxPoint x="210" y="600" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="AYrtmmuakhs-ZCIX8E3e-38" edge="1" parent="1" source="AYrtmmuakhs-ZCIX8E3e-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=light-dark(#000000,#FF0000);" target="AYrtmmuakhs-ZCIX8E3e-33" value="COMANDO&lt;br&gt;+&lt;br&gt;kubeconfig">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="5jd3hUYaJrCvtRUl10YM" name="Página-3">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

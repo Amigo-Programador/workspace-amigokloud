@@ -16,7 +16,7 @@ const webSocket = new WebSocket.Server({ server }); // abre una conexion websock
 webSocket.on('connection', ws => { //se ejecuta cuando alguien se conecta
     console.log('✨ Nuevo estudiante en AmigoKloud conectado');
     // subproceso dentro del programa node.js
-    const ptyProcess = pty.spawn('docker', ['run', '-it', '--rm', 'amigokloud'], // Se borra al cerrar para no dejar basura, El nombre que le pusimos en el paso 1
+    const ptyProcess = pty.spawn('docker', ['run', '-it', '--rm', 'amigokloud'], // --rm Se borra al cerrar para no dejar basura, El nombre que le pusimos en el paso 1
         { cols: 80, rows: 24 }); // crea un terminal y solo escucha lo que node.js le diga
     
     // informacion que llega a traves del websocket
